@@ -36,6 +36,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sdas-19/leetcode_soln/tree/master/0023-merge-k-sorted-lists) |
+| [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -65,6 +66,7 @@
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sdas-19/leetcode_soln/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -79,6 +81,7 @@
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sdas-19/leetcode_soln/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
 ## Math
 |  |
 | ------- |
@@ -123,6 +126,7 @@
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -161,6 +165,7 @@
 | ------- |
 | [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/sdas-19/leetcode_soln/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -189,4 +194,13 @@
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
+| [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
+## Segment Tree
+|  |
+| ------- |
+| [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
 <!---LeetCode Topics End-->
