@@ -64,22 +64,26 @@
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sdas-19/leetcode_soln/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sdas-19/leetcode_soln/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sdas-19/leetcode_soln/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
 | [0018-4sum](https://github.com/sdas-19/leetcode_soln/tree/master/0018-4sum) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sdas-19/leetcode_soln/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sdas-19/leetcode_soln/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
