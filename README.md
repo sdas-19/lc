@@ -62,6 +62,7 @@
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/sdas-19/leetcode_soln/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
@@ -111,6 +112,7 @@
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1250-longest-common-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/1250-longest-common-subsequence) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sdas-19/leetcode_soln/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/sdas-19/leetcode_soln/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
 ## Backtracking
@@ -206,4 +208,8 @@
 |  |
 | ------- |
 | [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
+## Matrix
+|  |
+| ------- |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/sdas-19/leetcode_soln/tree/master/2193-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
