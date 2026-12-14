@@ -58,6 +58,7 @@
 | [0213-house-robber-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
 | [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
+| [0503-next-greater-element-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0503-next-greater-element-ii) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
@@ -163,6 +164,7 @@
 ## Stack
 |  |
 | ------- |
+| [0503-next-greater-element-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/sdas-19/leetcode_soln/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
@@ -193,6 +195,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0503-next-greater-element-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
 | [4326-count-shadow-pairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4326-count-shadow-pairs-ii) |
 ## Binary Indexed Tree
